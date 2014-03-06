@@ -1,4 +1,3 @@
-
 This video contains a short intro demo and a guide for creating dashboards, editing graphs and created templated dashboards: http://www.youtube.com/watch?v=OUvJamHeMpw
 
 ###Editing dashboards
